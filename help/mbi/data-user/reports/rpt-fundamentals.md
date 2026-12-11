@@ -154,7 +154,7 @@ Vedi di seguito:
 1. Fai clic sull’icona a forma di ingranaggio nell’angolo in alto a destra di qualsiasi rapporto.
 1. Dal menu a discesa, selezionare `Enlarge`.
 1. Quando il report viene ingrandito, fare clic su **[!UICONTROL Download]** nell&#39;angolo superiore destro del report.
-1. Seleziona il formato immagine preferito dal menu a discesa. Il download inizia immediatamente.
+1. Select il formato immagine preferito dal menu a discesa. Il download inizia immediatamente.
 
 Vedi di seguito:
 
